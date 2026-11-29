@@ -1112,8 +1112,10 @@ footer {
     white-space: nowrap;
 }
 
-.fac-status--online  { color: #107c10; }
-.fac-status--offline { color: #d13438; }
+.fac-status--online    { color: #107c10; }
+.fac-status--offline   { color: #d13438; }
+.fac-status--unknown   { color: #8a8886; }
+.fac-status--needs-key { color: #a16a00; }
 
 .fac-status-dot {
     width: 7px;
@@ -1122,8 +1124,10 @@ footer {
     flex-shrink: 0;
 }
 
-.fac-status--online  .fac-status-dot { background: #107c10; }
-.fac-status--offline .fac-status-dot { background: #d13438; }
+.fac-status--online    .fac-status-dot { background: #107c10; }
+.fac-status--offline   .fac-status-dot { background: #d13438; }
+.fac-status--unknown   .fac-status-dot { background: #8a8886; }
+.fac-status--needs-key .fac-status-dot { background: #a16a00; }
 
 .fac-url {
     font-size: 0.82rem;

@@ -14,10 +14,14 @@ namespace x402dev.Services
         ILogger<ContentService> logger,
         ILoggerFactory loggerFactory)
     {
+        private static readonly TimeSpan MinRefreshInterval = TimeSpan.FromSeconds(30);
+
         private readonly string facilitatorsCacheKey = "facilitators";
         private readonly string facilitatorsETagCacheKey = "facilitators-etag";
         private readonly string githubBase = "https://raw.githubusercontent.com/michielpost/x402-dev/refs/heads/master/";
         private readonly SemaphoreSlim _testLock = new(1, 1);
+        private readonly SemaphoreSlim _refreshLock = new(1, 1);
+        private DateTimeOffset lastRefresh = DateTimeOffset.MinValue;
 
         public async Task Initialize()
         {
@@ -39,14 +43,47 @@ namespace x402dev.Services
 
         public async Task UpdateFromGithub()
         {
+            await Task.Delay(TimeSpan.FromMinutes(1)); //delay to allow startup to complete
+
+            await RefreshFromGithub();
+        }
+
+        /// <summary>
+        /// Fetches the facilitator list from GitHub and replaces the cached copy when the content changed.
+        /// </summary>
+        /// <param name="bypassCdnCache">
+        /// Adds a cache busting query parameter so a manual refresh does not get the cached copy
+        /// served by the raw.githubusercontent.com CDN (which caches for 5 minutes).
+        /// </param>
+        /// <returns>Whether the cached content was updated.</returns>
+        public async Task<ContentRefreshOutcome> RefreshFromGithub(bool bypassCdnCache = false)
+        {
+            if (!await _refreshLock.WaitAsync(0))
+            {
+                logger.LogInformation("A facilitator content refresh is already running. Skipping concurrent execution.");
+                return ContentRefreshOutcome.Skipped;
+            }
+
             try
             {
-                await Task.Delay(TimeSpan.FromMinutes(1)); //delay to allow startup to complete
+                if (DateTimeOffset.UtcNow - lastRefresh < MinRefreshInterval)
+                {
+                    logger.LogInformation("Facilitator content was refreshed recently. Skipping.");
+                    return ContentRefreshOutcome.Skipped;
+                }
+
+                lastRefresh = DateTimeOffset.UtcNow;
+
+                var url = githubBase + "facilitators.json";
+                if (bypassCdnCache)
+                {
+                    url += $"?t={DateTimeOffset.UtcNow.ToUnixTimeMilliseconds()}";
+                }
 
                 //make HttpClient request to get the latest content from GitHub
                 var httpClient = httpClientFactory.CreateClient();
 
-                var request = new HttpRequestMessage(HttpMethod.Get, githubBase + "facilitators.json");
+                var request = new HttpRequestMessage(HttpMethod.Get, url);
                 var response = await httpClient.SendAsync(request, HttpCompletionOption.ResponseHeadersRead);
                 response.EnsureSuccessStatusCode();
 
@@ -66,17 +103,34 @@ namespace x402dev.Services
                     var facilitators = System.Text.Json.JsonSerializer.Deserialize<List<FacilitatorData>>(facilitatorJson);
                     memoryCache.Set(facilitatorsCacheKey, facilitators);
 
-                    await TestFacilitators();
+                    // Run the (slow) facilitator checks in the background so callers are not blocked.
+                    _ = Task.Run(async () =>
+                    {
+                        try
+                        {
+                            await TestFacilitators();
+                        }
+                        catch (Exception ex)
+                        {
+                            logger.LogError(ex, "Error testing facilitators after content update");
+                        }
+                    });
 
+                    return ContentRefreshOutcome.Updated;
                 }
-               
+
+                return ContentRefreshOutcome.NotChanged;
             }
             catch (Exception ex)
             {
                 //log error
                 logger.LogError(ex, "Error updating content from GitHub");
+                return ContentRefreshOutcome.Failed;
             }
-
+            finally
+            {
+                _refreshLock.Release();
+            }
         }
 
         public async Task<List<FacilitatorData>> GetFacilitators()
@@ -110,8 +164,9 @@ namespace x402dev.Services
                 var cachedFacilitators = await GetFacilitators();
                 var facilitators = cachedFacilitators.Select(f => f with { }).ToList();
 
+                // Every facilitator is checked, including the ones that require an API key:
+                // keyless calls often still succeed, and a failure is reported as "needs API key" in the UI.
                 var toCheck = facilitators
-                    .Where(x => !x.NeedsApiKey || x.Name == "Coinbase")
                     .Where(x => !x.NextCheck.HasValue
                     || x.NextCheck.Value <= DateTime.UtcNow).ToList();
 
@@ -132,6 +187,11 @@ namespace x402dev.Services
                         if (facilitator.Name == "Coinbase")
                         {
                             //Use Coinbase Facilitator client with API keys
+                            if (string.IsNullOrWhiteSpace(coinbaseOptions.Value.ApiKeyId) || string.IsNullOrWhiteSpace(coinbaseOptions.Value.ApiKeySecret))
+                            {
+                                logger.LogWarning("Coinbase needs an API key: set CoinbaseOptions:ApiKeyId and CoinbaseOptions:ApiKeySecret (CoinbaseOptions__ApiKeyId / CoinbaseOptions__ApiKeySecret) to test it with credentials.");
+                            }
+
                             facilitatorClient = new CoinbaseFacilitatorClient(httpClient, coinbaseOptions, loggerFactory);
                         }
 

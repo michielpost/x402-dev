@@ -35,8 +35,22 @@ To add a new project, edit the [`Projects.md`](./Projects.md) file and open a Pu
 Provide a name, link and a short 1 description or tagline.
 
 ### Add a Facilitator
-To add a new facilitator, edit the [`facilitations.json`](./facilitations.json) file and open a Pull Request (PR).  
+To add a new facilitator, edit the [`facilitators.json`](./facilitators.json) file and open a Pull Request (PR).  
 Make sure to include the required fields and follow the existing structure.
+
+Changes to `facilitators.json` do **not** trigger a deployment: the API server reloads the file from GitHub every 10 minutes, so a merged change is live within about 10 minutes.  
+Every facilitator is checked, including the ones with `"NeedsApiKey": true`. When a facilitator cannot be used without credentials, it is shown with the status **Needs API key** instead of Offline.
+
+Coinbase is checked with the CDP credentials from configuration, so a configured key is used for the check. Set `CoinbaseOptions__ApiKeyId` (the CDP key name) and `CoinbaseOptions__ApiKeySecret` (the base64 Ed25519 key secret) as app settings or user secrets; without them Coinbase keeps reporting **Needs API key**.
+
+#### Manual refresh
+To update the live list immediately, call the refresh endpoint with the secret configured in the `AdminApi__Secret` app setting:
+
+```
+curl -X POST https://api2.x402dev.com/content/refresh -H "Content-Type: application/json" -d "{\"secret\":\"<secret>\"}"
+```
+
+The response reports whether the content changed and how many facilitators are loaded. The endpoint is disabled when no `AdminApi__Secret` is configured.
 
 ---
 
