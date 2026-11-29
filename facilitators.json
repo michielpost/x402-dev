@@ -2,7 +2,7 @@
   {
     "Name": "X Pay (Base)",
     "Url": "https://facilitator-xpay.llc",
-    "NeedsApiKey": true
+    "NeedsApiKey": false
   },
   {
     "Name": "Coinbase",
