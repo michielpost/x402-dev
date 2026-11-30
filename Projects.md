@@ -123,6 +123,8 @@ Platforms that implement or enable payments, monetization, or x402 integration.
 
 - [paydlux check](https://check.paydlux.com) - Metered 402-endpoint preflight: POST the URL before your agent pays; the service fully parses the endpoint's own payment terms (payTo, asset, issuer, network, amount) or flags them unreadable instead of vouching, probes the host, and returns PAYABLE / NOT_PAYABLE / REFUSED with an on-chain receipt. 0.08 XLM (~$0.01) settled on Stellar mainnet, MIT open source, npm client @paydlux/agent. [GitHub](https://github.com/Mesher589/paydlux)
 - [SiftingIO](https://x402.sifting.io) - Real-time and historical market data for AI agents over x402 v2: forex (incl. TRY pairs), crypto, commodities and metals, US stocks, SEC fundamentals, technical signals and the US economic calendar. 41 GET routes, $0.002-$0.02 USDC per call on Base, no API key; 4xx/5xx are not charged. [OpenAPI](https://x402.sifting.io/openapi.json) | [Discovery](https://x402.sifting.io/.well-known/x402) | [llms.txt](https://x402.sifting.io/llms.txt)
+- [agentshield.live](https://agentshield.live/?ref=x402dev) - Checks an agent runs before money moves: supplier check against the official company register, EU VIES, GLEIF, IBAN and name match ($0.05), transfer ($0.02), invoice ($0.03), register and GLEIF lookups ($0.02), plus about 190 cheaper single checks. USDC on Base via x402 v2; HTTP + MCP. [OpenAPI](https://agentshield.live/openapi.json) | [Discovery](https://agentshield.live/.well-known/x402.json) | [MCP](https://agentshield.live/mcp)
+
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
 
