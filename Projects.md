@@ -126,6 +126,7 @@ Platforms that implement or enable payments, monetization, or x402 integration.
 - [SiftingIO](https://x402.sifting.io) - Real-time and historical market data for AI agents over x402 v2: forex (incl. TRY pairs), crypto, commodities and metals, US stocks, SEC fundamentals, technical signals and the US economic calendar. 41 GET routes, $0.002-$0.02 USDC per call on Base, no API key; 4xx/5xx are not charged. [OpenAPI](https://x402.sifting.io/openapi.json) | [Discovery](https://x402.sifting.io/.well-known/x402) | [llms.txt](https://x402.sifting.io/llms.txt)
 - [agentshield.live](https://agentshield.live/?ref=x402dev) - Checks an agent runs before money moves: supplier check against the official company register, EU VIES, GLEIF, IBAN and name match ($0.05), transfer ($0.02), invoice ($0.03), register and GLEIF lookups ($0.02), plus about 190 cheaper single checks. USDC on Base via x402 v2; HTTP + MCP. [OpenAPI](https://agentshield.live/openapi.json) | [Discovery](https://agentshield.live/.well-known/x402.json) | [MCP](https://agentshield.live/mcp)
 - [HumanShot GEO Probe](https://humanshot.dev/) - Pay-per-call API for ChatGPT web search answers and available citations from Seoul, Tokyo, or Oregon. POST `/v1/chat` costs 0.06 native USDC on Solana mainnet via x402 v2 exact. [OpenAPI](https://humanshot.dev/openapi.json) | [Discovery](https://humanshot.dev/.well-known/x402)
+- [Lordevo Shop](https://shop.lordevo.com) - 64 pay-per-call tools for AI agents over HTTP and MCP: website, SEO, DNS, email and data checks (58 quick checks, a site report, 5 free helpers). Quick checks from $0.0021, site report $0.005, SEO audit $1, safe scan $0.50, deep scan $2.50, USDC on Base via x402; no account or API key. [MCP](https://shop.lordevo.com/mcp) | [OpenAPI](https://shop.lordevo.com/openapi.json) | [llms.txt](https://shop.lordevo.com/llms.txt)
 
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
@@ -184,6 +185,8 @@ Libraries, SDKs, and dev tools for building with x402.
 - [plugin-caelara-x402](https://github.com/kingefman1-cmyk/plugin-caelara-x402) - TypeScript package that exposes 100 Caelara Labs API endpoints as agent tools, paid per call in USDC on Base with x402-fetch and viem. Enforces a MAX_USDC cap and a pinned payTo, and includes ElizaOS, Coinbase AgentKit and Virtuals GAME adapters.
 
 - [Verified x402](https://github.com/verifiedx402/verified-x402-mcp) - MCP server and directory of paid x402 APIs with free search and endpoint check tools and a paid ranked recommendation. Also published on npm as [@verifiedx402/mcp](https://www.npmjs.com/package/@verifiedx402/mcp).
+
+- [Lordevo Agent Directory](https://lordevo.com/agents) - Free, read-only directory of x402 pay-per-call APIs, MCP servers and API-key or free APIs, with Lordevo's own checks (live 402 quote vs listed price, uptime, speed). REST search API and remote MCP server; no sign-up. [MCP](https://lordevo.com/mcp) | [OpenAPI](https://lordevo.com/openapi.json) | [llms.txt](https://lordevo.com/llms.txt)
 
 ## x402 Developer Sandboxes & Testing
 Tools and playgrounds to experiment and prototype with x402.
