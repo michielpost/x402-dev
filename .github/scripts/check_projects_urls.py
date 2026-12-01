@@ -7,7 +7,7 @@ src/x402dev.Services/X402ApiService.cs (AddX402ApiAsync):
   * hosts that are a literal IP address are not allowed
   * hosts containing a dashed IP pattern (e.g. 204-168-208-32) are not allowed
   * hosts containing a blocked domain substring (netlify, trycloudflare, workers.dev,
-    sslip.io) are not allowed
+    sslip.io, amazonaws.com) are not allowed
 
 Additional rule enforced by this pull-request check:
 
@@ -31,7 +31,7 @@ import sys
 from urllib.parse import urlsplit
 
 TARGET_FILE = "Projects.md"
-BLOCKED_DOMAIN_SUBSTRINGS = ("netlify", "onrender", "trycloudflare", "workers.dev", "pages.dev", "railway.app", "vercel.app", "sslip.io", "ts.net", "agent-tools.cloud", "402index", "dpdns.org", "fly.dev")
+BLOCKED_DOMAIN_SUBSTRINGS = ("netlify", "onrender", "trycloudflare", "workers.dev", "pages.dev", "railway.app", "vercel.app", "sslip.io", "ts.net", "agent-tools.cloud", "402index", "dpdns.org", "fly.dev", "amazonaws.com")
 DASHED_IP_REGEX = re.compile(r"\d{1,3}-\d{1,3}-\d{1,3}-\d{1,3}")
 URL_REGEX = re.compile(r"https?://[^\s)<>\"'`]+", re.IGNORECASE)
 MARKER = "<!-- projects-md-url-check -->"
