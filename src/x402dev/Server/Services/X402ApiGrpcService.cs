@@ -183,7 +183,8 @@ namespace x402dev.Server.Services
             ["hedera:"] = "Hedera",
             ["tezos:"] = "Tezos",
             ["cosmos:"] = "Cosmos",
-            ["polkadot:"] = "Polkadot"
+            ["polkadot:"] = "Polkadot",
+            ["nano:"] = "Nano"
         };
 
         /// <summary>
@@ -200,11 +201,7 @@ namespace x402dev.Server.Services
                 {
                     requirement.AssetName = assetInfo.Name;
 
-                    if (decimal.TryParse(requirement.Amount, System.Globalization.CultureInfo.InvariantCulture, out var amount))
-                    {
-                        requirement.AmountFormatted = (amount / (decimal)Math.Pow(10, assetInfo.Decimals))
-                            .ToString("0.######", System.Globalization.CultureInfo.InvariantCulture);
-                    }
+                    requirement.AmountFormatted = PaymentAmountFormatter.Format(requirement.Amount, assetInfo.Decimals);
                 }
             }
 
