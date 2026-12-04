@@ -1,8 +1,8 @@
 using Nethereum.Signer;
 using ProtoBuf.Grpc;
 using System.Text.Json;
+using x402.Core;
 using x402dev.Services;
-using x402dev.Shared.Formatting;
 using x402dev.Shared.Interfaces;
 using X402ApiModel = x402dev.Shared.Models.X402Api;
 
@@ -202,7 +202,11 @@ namespace x402dev.Server.Services
                 {
                     requirement.AssetName = assetInfo.Name;
 
-                    requirement.AmountFormatted = PaymentAmountFormatter.Format(requirement.Amount, assetInfo.Decimals);
+                    var formatted = PaymentAmountFormatter.Format(requirement.Amount, assetInfo.Decimals);
+                    if (!string.IsNullOrEmpty(formatted))
+                    {
+                        requirement.AmountFormatted = formatted;
+                    }
                 }
             }
 

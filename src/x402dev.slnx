@@ -6,7 +6,6 @@
   </Folder>
   <Folder Name="/Tests/">
     <Project Path="../tests/CredentialedCorsOriginChecks/CredentialedCorsOriginChecks.csproj" />
-    <Project Path="../tests/PaymentDisplayChecks/PaymentDisplayChecks.csproj" />
     <Project Path="../tests/PublicProxySecurityChecks/PublicProxySecurityChecks.csproj" />
   </Folder>
   <Project Path="x402dev.Database/x402dev.Database.csproj" Id="6f853a46-c310-4ca9-9db7-0742ac3cae88" />

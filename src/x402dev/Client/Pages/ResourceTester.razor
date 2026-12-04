@@ -6,11 +6,11 @@
 @using x402.Client.EVM
 @using x402.Client.Events
 @using x402.Client.v2
+@using x402.Core
 @using x402.Core.Enums
 @using x402.Core.Interfaces
 @using x402.Core.Models.v2
 @using x402dev.Server.Models
-@using x402dev.Shared.Formatting
 @inject IHttpClientFactory HttpClientFactory
 @inject IAssetInfoProvider AssetInfoProvider
 @inherits BaseMetaMaskPage
@@ -535,7 +535,7 @@
         if (assetInfo != null)
         {
             var formatted = PaymentAmountFormatter.Format(amount, assetInfo.Decimals);
-            if (formatted != null)
+            if (!string.IsNullOrEmpty(formatted))
             {
                 return string.IsNullOrEmpty(assetInfo.Name) ? formatted : $"{formatted} {assetInfo.Name}";
             }

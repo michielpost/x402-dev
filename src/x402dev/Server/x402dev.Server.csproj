@@ -11,9 +11,9 @@
 
 	<ItemGroup>
 		<PackageReference Include="Markdig" Version="1.6.0" />
-		<PackageReference Include="ModelContextProtocol.AspNetCore" Version="2.4.0" />
+		<PackageReference Include="ModelContextProtocol.AspNetCore" Version="2.4.1" />
 		<PackageReference Include="Swashbuckle.AspNetCore.Filters" Version="11.0.0" />
-		<PackageReference Include="x402" Version="2.5.1">
+		<PackageReference Include="x402" Version="2.6.0">
 			<TreatAsUsed>true</TreatAsUsed>
 		</PackageReference>
 		<PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="11.0.0" />

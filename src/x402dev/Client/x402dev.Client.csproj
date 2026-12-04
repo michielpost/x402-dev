@@ -24,6 +24,7 @@
 		<PackageReference Include="Grpc.Net.Client.Web" Version="2.85.0" />
 		<PackageReference Include="System.ServiceModel.Primitives" Version="10.1.0" />
 		<PackageReference Include="x402.Client.EVM" Version="2.5.0" />
+		<PackageReference Include="x402.Core" Version="2.6.0" />
 		<PackageReference Include="Nethereum.Metamask.Blazor" Version="7.1.0" />
 		<PackageReference Include="BlazorWasmPreRendering.Build" Version="11.0.0" />
 	</ItemGroup>
