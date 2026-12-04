@@ -1,8 +1,8 @@
 name: Security checks
 
 # Runs the offline security harnesses that guard the public x402 proxy and the
-# credentialed CORS allow-list. Both projects link the production source files
-# directly, so a regression in the guards fails this workflow.
+# credentialed CORS allow-list, and the payment amount display checks. Each project
+# links the production source files directly, so a regression fails this workflow.
 on:
   pull_request:
   push:
@@ -30,3 +30,6 @@ jobs:
 
       - name: Credentialed CORS origin checks
         run: dotnet run --project tests/CredentialedCorsOriginChecks --configuration Release
+
+      - name: Payment amount display checks
+        run: dotnet run --project tests/PaymentDisplayChecks --configuration Release
