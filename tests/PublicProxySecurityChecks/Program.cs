@@ -8,6 +8,9 @@ static void Check(bool actual, string name)
     Console.WriteLine("PASS " + name);
 }
 
+static byte[] WithPreamble(System.Text.Encoding encoding, string text) =>
+    [.. encoding.GetPreamble(), .. encoding.GetBytes(text)];
+
 string[] blocked =
 [
     "file:///etc/passwd", "ftp://example.com/path", "http://localhost/",
@@ -81,6 +84,24 @@ using (var streamedTooLarge = new StreamContent(new UnknownLengthStream(new byte
     Check(await BoundedContentReader.ReadStringAsync(streamedTooLarge, 1024) is null, "oversized streamed body refused without Content-Length");
 }
 
+// Byte order marks: like HttpContent.ReadAsStringAsync, the reader must not return
+// the BOM as text (a leading U+FEFF makes the x402 v1 body invalid JSON) and must
+// use it to pick the encoding when no charset is declared.
+const string v1Body = "{\"x402Version\":1,\"accepts\":[]}";
+using (var utf8Bom = new ByteArrayContent(WithPreamble(System.Text.Encoding.UTF8, v1Body)))
+{
+    Check(await BoundedContentReader.ReadStringAsync(utf8Bom) == v1Body, "UTF-8 byte order mark not returned as text");
+}
+using (var utf8BomWithCharset = new ByteArrayContent(WithPreamble(System.Text.Encoding.UTF8, v1Body)))
+{
+    utf8BomWithCharset.Headers.ContentType = new("application/json") { CharSet = "utf-8" };
+    Check(await BoundedContentReader.ReadStringAsync(utf8BomWithCharset) == v1Body, "UTF-8 byte order mark not returned as text when charset is declared");
+}
+using (var utf16Bom = new ByteArrayContent(WithPreamble(System.Text.Encoding.Unicode, v1Body)))
+{
+    Check(await BoundedContentReader.ReadStringAsync(utf16Bom) == v1Body, "UTF-16 body without charset decoded from its byte order mark");
+}
+
 using var handler = PublicProxyNetworkPolicy.CreateHandler();
 Check(!handler.AllowAutoRedirect, "redirects never followed by the server");
 Check(!handler.UseProxy, "environment proxy cannot bypass validated direct socket");
@@ -96,7 +117,7 @@ catch (HttpRequestException ex)
 {
     Check(ex.ToString().Contains("Unsafe outbound proxy destination", StringComparison.Ordinal), "actual HttpClient localhost connect refused by policy");
 }
-Console.WriteLine($"ALL OFFLINE PUBLIC-PROXY SECURITY CHECKS PASS: {blocked.Length} denied URL inputs, 3 public cases, 7 boundary checks, 7 blocked ports, 4 allowed ports, 7 dropped headers, 4 forwarded headers, 4 body-size cases. No production/network/external service requested.");
+Console.WriteLine($"ALL OFFLINE PUBLIC-PROXY SECURITY CHECKS PASS: {blocked.Length} denied URL inputs, 3 public cases, 7 boundary checks, 7 blocked ports, 4 allowed ports, 7 dropped headers, 4 forwarded headers, 4 body-size cases, 3 byte-order-mark cases. No production/network/external service requested.");
 
 /// <summary>A stream with no discoverable length, so the reader must enforce the ceiling while streaming.</summary>
 sealed class UnknownLengthStream(byte[] data) : Stream
