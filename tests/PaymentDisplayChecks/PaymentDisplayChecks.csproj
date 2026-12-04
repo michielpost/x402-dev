@@ -7,6 +7,6 @@
   </PropertyGroup>
   <ItemGroup>
     <!-- Test the exact production formatter without running the server. -->
-    <Compile Include="../../src/x402dev/Server/Services/PaymentAmountFormatter.cs" Link="PaymentAmountFormatter.cs" />
+    <Compile Include="../../src/x402dev/Shared/Formatting/PaymentAmountFormatter.cs" Link="PaymentAmountFormatter.cs" />
   </ItemGroup>
 </Project>

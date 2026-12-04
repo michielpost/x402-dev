@@ -2,6 +2,7 @@ using Nethereum.Signer;
 using ProtoBuf.Grpc;
 using System.Text.Json;
 using x402dev.Services;
+using x402dev.Shared.Formatting;
 using x402dev.Shared.Interfaces;
 using X402ApiModel = x402dev.Shared.Models.X402Api;
 
