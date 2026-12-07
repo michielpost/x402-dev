@@ -131,6 +131,7 @@ Platforms that implement or enable payments, monetization, or x402 integration.
 - [HumanShot GEO Probe](https://humanshot.dev/) - Pay-per-call API for ChatGPT web search answers and available citations from Seoul, Tokyo, or Oregon. POST `/v1/chat` costs 0.06 native USDC on Solana mainnet via x402 v2 exact. [OpenAPI](https://humanshot.dev/openapi.json) | [Discovery](https://humanshot.dev/.well-known/x402)
 - [Grounded Extract](https://extract.sentinelintel.org/extract) - Turns text into JSON for AI agents and returns a grounded map showing whether each value occurs in the text, at 0.005 USDC per call on Base over x402, with no account or API key.
 - [Grounded Screen](https://extract.sentinelintel.org/screen) - Checks untrusted text for prompt injection and returns a verdict plus the suspicious spans, each with offsets the server verified against the text, at 0.003 USDC per call on Base.
+- [Nexsusa Data API](https://api.nexsusa.com) - 96 pay-per-call data and automation endpoints for machine-to-machine clients. x402 v2 on Base, $0.001-$0.50 USDC/call, no accounts or API keys. [Discovery](https://api.nexsusa.com/.well-known/x402.json) | [Python client](https://api.nexsusa.com/client.py) | [Example](https://github.com/ROGT7/nexsusa-x402-example)
 
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
