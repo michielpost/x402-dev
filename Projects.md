@@ -193,6 +193,7 @@ Libraries, SDKs, and dev tools for building with x402.
 
 - [Verified x402](https://github.com/verifiedx402/verified-x402-mcp) - MCP server and directory of paid x402 APIs with free search and endpoint check tools and a paid ranked recommendation. Also published on npm as [@verifiedx402/mcp](https://www.npmjs.com/package/@verifiedx402/mcp).
 - [grounded-screen](https://github.com/argus-forge/grounded-screen) - Python client, Claude Code hook and LiteLLM guardrail that screens tool results for prompt injection before the agent reads them, at 0.003 USDC per screened call on Base, with no account.
+- [Shapers](https://shapers.si/docs/mcp) - Evidence-backed technical talent search API and Streamable HTTP MCP server finding engineers and scientists from public work (GitHub PRs, OpenAlex/ORCID papers, USPTO patents, SBIR awards, and technical filings). $0.10-$0.35 USDC per call on Base via x402 v2, no account or API key (`get_profile` $0.10, `find_similar_projects` $0.10, `find_candidates` $0.35 per 5-candidate page). [Discovery](https://mcp.shapers.si/.well-known/x402) | [OpenAPI](https://mcp.shapers.si/openapi.json) | [MCP](https://mcp.shapers.si/mcp) | [Skill](https://shapers.si/x402/SKILL.md)
 
 ## x402 Developer Sandboxes & Testing
 Tools and playgrounds to experiment and prototype with x402.
