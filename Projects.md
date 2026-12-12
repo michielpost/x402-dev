@@ -194,6 +194,7 @@ Libraries, SDKs, and dev tools for building with x402.
 
 - [Verified x402](https://github.com/verifiedx402/verified-x402-mcp) - MCP server and directory of paid x402 APIs with free search and endpoint check tools and a paid ranked recommendation. Also published on npm as [@verifiedx402/mcp](https://www.npmjs.com/package/@verifiedx402/mcp).
 - [grounded-screen](https://github.com/argus-forge/grounded-screen) - Python client, Claude Code hook and LiteLLM guardrail that screens tool results for prompt injection before the agent reads them, at 0.003 USDC per screened call on Base, with no account.
+- [Meridian by Mountain Wave](https://meridian.mountainwave.ai) - 574.8M+ US & global public records across 17 verticals (FDA, USPTO, SEC Form ADV/EDGAR, DOL ERISA 5500, USAspending GovCon, OFAC, Construction Permits) behind 1 REST API, 121 MCP tools (MCP `2026-07-28`/`2025-11-25` + interactive `ui://` MCP Apps), and 27 always-402 Base Mainnet USDC endpoints (`$0.005–$0.25`/call via Coinbase CDP facilitator, zero signup). [x402 Manifest](https://meridian.mountainwave.ai/.well-known/x402.json) | [MCP](https://github.com/aaronwestphal/meridian-mcp) | [Python SDK](https://github.com/aaronwestphal/meridian-python)
 
 ## x402 Developer Sandboxes & Testing
 Tools and playgrounds to experiment and prototype with x402.
