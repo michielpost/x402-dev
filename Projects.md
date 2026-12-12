@@ -135,6 +135,7 @@ Platforms that implement or enable payments, monetization, or x402 integration.
 - [HumanShot GEO Probe](https://humanshot.dev/) - Pay-per-call API for ChatGPT web search answers and available citations from Seoul, Tokyo, or Oregon. POST `/v1/chat` costs 0.06 native USDC on Solana mainnet via x402 v2 exact. [OpenAPI](https://humanshot.dev/openapi.json) | [Discovery](https://humanshot.dev/.well-known/x402)
 - [Grounded Extract](https://extract.sentinelintel.org/extract) - Turns text into JSON for AI agents and returns a grounded map showing whether each value occurs in the text, at 0.005 USDC per call on Base over x402, with no account or API key.
 - [Grounded Screen](https://extract.sentinelintel.org/screen) - Checks untrusted text for prompt injection and returns a verdict plus the suspicious spans, each with offsets the server verified against the text, at 0.003 USDC per call on Base.
+- [Fera Terra](https://feraterra.app) - L3 FIFO execution audit and copy-trade slippage simulator for Polymarket and Hyperliquid bots ($0.25 USDC/call on Base, Polygon or Arbitrum via x402 v2; free 50-fill preview). [OpenAPI](https://feraterra.app/openapi.json) | [Discovery](https://feraterra.app/.well-known/x402) | [MCP](https://mcp.feraterra.app/mcp) | [llms.txt](https://feraterra.app/llms.txt) | [GitHub](https://github.com/FeraTerra/feraterra-sim)
 
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
