@@ -141,6 +141,8 @@ PaperTrail HQ https://github.com/MPT-EaaS/x402-agentic-data-feeds - Real-time pr
 - [Grounded Extract](https://extract.sentinelintel.org/extract) - Turns text into JSON for AI agents and returns a grounded map showing whether each value occurs in the text, at 0.005 USDC per call on Base over x402, with no account or API key.
 - [Grounded Screen](https://extract.sentinelintel.org/screen) - Checks untrusted text for prompt injection and returns a verdict plus the suspicious spans, each with offsets the server verified against the text, at 0.003 USDC per call on Base.
 
+- [Suprsonic](https://suprsonic.ai/pay-per-call) - 26 keyless pay-per-call AI agent endpoints ($0.01 to $0.09/call in USDC on Base via x402 v2 or Tempo USDC.e via Stripe MPP): web search, Google Maps places and reviews, web scraping, screenshots, site intelligence, work email finding and verification, company/profile enrichment, AI images, TTS, batch STT, SRT/VTT subtitles, video/audio download, transcription, and sandboxed code execution. OpenAPI 3.1 at [suprsonic.ai/openapi.json](https://suprsonic.ai/openapi.json), discovery at [/.well-known/x402](https://suprsonic.ai/.well-known/x402), and hosted 26-tool MCP server at [suprsonic.ai/v1/mcp](https://suprsonic.ai/v1/mcp).
+
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
 
