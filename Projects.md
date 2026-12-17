@@ -1,4 +1,5 @@
 # x402 Ecosystem Overview
+- [SIMSUE x402](https://simsue-x402.simsuelabs.workers.dev/.well-known/x402) — Two pay-per-call security endpoints for agents on Base mainnet, USDC via x402 v2: `GET /phish?domain=` returns a phishing/drainer verdict (score, matched brand, evidence) from the SIMSUE phish-watch feed for $0.005, and `GET /contract?address=` returns code presence, balance, nonce and known-malicious matches for $0.01. OpenAPI at `/openapi.json`, catalog at `/catalog`. No signup, no API key; the phish verdict is observed feed data, not an audit.
 ## x402 Enabled APIs & Services
 Platforms that implement or enable payments, monetization, or x402 integration.
 PaperTrail HQ https://github.com/MPT-EaaS/x402-agentic-data-feeds - Real-time prediction market arbitrage, UMA resolution gap sweepers, and delta-neutral funding feeds on Base ($0.001-$0.025 USDC via x402 v2). GitHub https://github.com/MPT-EaaS/x402-agentic-data-feeds | OpenAPI https://raw.githubusercontent.com/MPT-EaaS/x402-agentic-data-feeds/main/openapi.json | llms.txt https://raw.githubusercontent.com/MPT-EaaS/x402-agentic-data-feeds/main/llms.txt
