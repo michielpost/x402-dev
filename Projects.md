@@ -141,6 +141,7 @@ PaperTrail HQ https://github.com/MPT-EaaS/x402-agentic-data-feeds - Real-time pr
 - [HumanShot GEO Probe](https://humanshot.dev/) - Pay-per-call API for ChatGPT web search answers and available citations from Seoul, Tokyo, or Oregon. POST `/v1/chat` costs 0.06 native USDC on Solana mainnet via x402 v2 exact. [OpenAPI](https://humanshot.dev/openapi.json) | [Discovery](https://humanshot.dev/.well-known/x402)
 - [Grounded Extract](https://extract.sentinelintel.org/extract) - Turns text into JSON for AI agents and returns a grounded map showing whether each value occurs in the text, at 0.005 USDC per call on Base over x402, with no account or API key.
 - [Grounded Screen](https://extract.sentinelintel.org/screen) - Checks untrusted text for prompt injection and returns a verdict plus the suspicious spans, each with offsets the server verified against the text, at 0.003 USDC per call on Base.
+- [Viper402](https://viper402.dev) - Pre-trade safety checks for AI trading agents on Solana (token and transaction checks) and Base ERC-20 tokens (honeypot and buy/sell tax simulation, proxy/mint/blacklist permissions, liquidity and holder concentration), returning a SAFE/CAUTION/BLOCK verdict. Pay per call over x402 v2 in USDC on Solana or Base, $0.01-$0.04; 15 free calls per day, no API key. [OpenAPI](https://api.viper402.dev/openapi.json) | [Discovery](https://api.viper402.dev/.well-known/x402) | [GitHub](https://github.com/viper402dev/viper402)
 
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
