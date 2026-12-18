@@ -30,3 +30,6 @@ jobs:
 
       - name: Credentialed CORS origin checks
         run: dotnet run --project tests/CredentialedCorsOriginChecks --configuration Release
+
+      - name: SQLite WAL cleanup checks
+        run: dotnet run --project tests/SqliteWalCleanupChecks --configuration Release
