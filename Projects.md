@@ -142,6 +142,9 @@ PaperTrail HQ https://github.com/MPT-EaaS/x402-agentic-data-feeds - Real-time pr
 - [Grounded Extract](https://extract.sentinelintel.org/extract) - Turns text into JSON for AI agents and returns a grounded map showing whether each value occurs in the text, at 0.005 USDC per call on Base over x402, with no account or API key.
 - [Grounded Screen](https://extract.sentinelintel.org/screen) - Checks untrusted text for prompt injection and returns a verdict plus the suspicious spans, each with offsets the server verified against the text, at 0.003 USDC per call on Base.
 - [Viper402](https://viper402.dev) - Pre-trade safety checks for AI trading agents: Solana token and transaction checks, plus Base ERC-20 honeypot, buy/sell tax, contract-permission, liquidity and holder checks, with a SAFE/CAUTION/BLOCK verdict. x402 v2, USDC on Solana or Base, $0.01-$0.04 per call; 15 free calls/day, no API key. [OpenAPI](https://api.viper402.dev/openapi.json) | [Discovery](https://api.viper402.dev/.well-known/x402) | [GitHub](https://github.com/viper402dev/viper402)
+- [AgentIntel](https://www.x402scan.com/server/30b64495-85f1-464a-a3d5-aff9d864c6c4) - Pay-per-call web, domain, PDF, feed and SEO/GEO intelligence API for AI agents: 7 x402 v2 endpoints, $0.01-$0.75 USDC on Base, no API key. Client and MCP server: [GitHub](https://github.com/Csababoss-ai/x402-agent-tools).
+- [ChainPulse](https://www.x402scan.com/server/95bcd522-1c71-49cd-b767-0ff0df923c5e) - Pay-per-call crypto and DeFi data API for AI agents: token snapshots, DeFi yields, token security, wallet profiles and DEX trends. 7 x402 v2 endpoints, $0.01-$0.75 USDC on Base. [GitHub](https://github.com/Csababoss-ai/x402-agent-tools).
+- [DevIntel](https://www.x402scan.com/server/2f76eb8e-59a4-4d57-b952-a3803242da92) - Pay-per-call open-source intelligence API for AI agents: npm/PyPI audits, OSV.dev CVE scans, GitHub repo intel with OpenSSF Scorecard and subdomain discovery. 7 x402 v2 endpoints, $0.01-$0.75 USDC on Base. [GitHub](https://github.com/Csababoss-ai/x402-agent-tools).
 
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
@@ -201,6 +204,7 @@ Libraries, SDKs, and dev tools for building with x402.
 
 - [Verified x402](https://github.com/verifiedx402/verified-x402-mcp) - MCP server and directory of paid x402 APIs with free search and endpoint check tools and a paid ranked recommendation. Also published on npm as [@verifiedx402/mcp](https://www.npmjs.com/package/@verifiedx402/mcp).
 - [grounded-screen](https://github.com/argus-forge/grounded-screen) - Python client, Claude Code hook and LiteLLM guardrail that screens tool results for prompt injection before the agent reads them, at 0.003 USDC per screened call on Base, with no account.
+- [x402-agent-tools](https://github.com/Csababoss-ai/x402-agent-tools) - Open-source MIT stdio MCP server, CLI and TypeScript client for 21 pay-per-call x402 v2 endpoints across the AgentIntel, ChainPulse and DevIntel APIs (USDC on Base), with a per-call spending cap and quote-only mode when no wallet key is set.
 
 ## x402 Developer Sandboxes & Testing
 Tools and playgrounds to experiment and prototype with x402.
