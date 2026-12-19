@@ -155,11 +155,7 @@ builder.Services.AddHsts(options =>
 var app = builder.Build();
 
 var sqlLiteBuilder = new SqliteConnectionStringBuilder(connectionString);
-var dbPath = Path.GetDirectoryName(sqlLiteBuilder.DataSource);
-if (dbPath != null && !Directory.Exists(dbPath))
-{
-    Directory.CreateDirectory(dbPath);
-}
+SqliteDataDirectory.EnsureExists(sqlLiteBuilder.DataSource);
 
 // Remove stale SQLite WAL/SHM files left behind by an abrupt shutdown or crash.
 // On Azure (and other network filesystems) a leftover -wal/-shm pair can prevent
