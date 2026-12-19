@@ -121,7 +121,7 @@
     "Name": "BOTERNITY Facilitator",
     "Url": "https://boternity.com/facilitator",
     "NeedsApiKey": true,
-    "Comments": "Independent, non-custodial facilitator built with Europe in mind. x402 v1 and v2, exact, USDC and EURC on Base (eip155:8453) and Solana mainnet; Base Sepolia and Solana Devnet for testing. Free API key, 1,000 free settlements per month per key, then $0.001 per settlement from a prepaid credit topped up via x402. Supported kinds: https://boternity.com/facilitator/supported"
+    "Comments": "Independent, non-custodial facilitator built with Europe in mind. x402 v1 and v2, exact, USDC and EURC on Base (eip155:8453) and Solana mainnet; Base Sepolia and Solana Devnet for testing. Free, zero commission: we pay the network fees (fair-use limit of 500 settlements per day). Free API key. Supported kinds: https://boternity.com/facilitator/supported"
   }
 ]
 
