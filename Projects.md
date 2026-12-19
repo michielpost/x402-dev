@@ -192,6 +192,7 @@ Libraries, SDKs, and dev tools for building with x402.
 - [x402-solana](https://github.com/payainetwork/x402-solana) - Solana SDK for x402
 - [x402magic](https://x402magic.xyz/) - Build payment-protected APIs in minutes with TypeScript
 - [x402scan](https://www.x402scan.com/) - Explore and analyze x402 transactions
+- [402board](https://402board.com) - Public measurements of x402 settlements on Base mainnet: sellers ranked by attributed USDC settlements, each row linked to its Basescan transaction; a free checked-seller directory JSON (/directory.json), llms.txt and an MCP endpoint, no read toll.
 
 - [CommaCheck Base](https://livastic-vm5-primary-20260911.github.io/base-usdc-csv-checkout/) - Experimental open-source browser CSV preview and wallet-initiated x402 v2 EIP-3009 checkout for a 0.005 USDC Base data-quality report. Live HTTP 402 quote verified; paid wallet flow tested with mocks only. [Source](https://github.com/livastic-vm5-primary-20260911/base-usdc-csv-checkout)
 
