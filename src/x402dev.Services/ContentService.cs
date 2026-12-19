@@ -21,6 +21,7 @@ namespace x402dev.Services
         private readonly string githubBase = "https://raw.githubusercontent.com/michielpost/x402-dev/refs/heads/master/";
         private readonly SemaphoreSlim _testLock = new(1, 1);
         private readonly SemaphoreSlim _refreshLock = new(1, 1);
+        private readonly object _facilitatorsWriteLock = new();
         private DateTimeOffset lastRefresh = DateTimeOffset.MinValue;
 
         public async Task Initialize()
@@ -101,7 +102,10 @@ namespace x402dev.Services
 
                     memoryCache.Set(facilitatorsETagCacheKey, etag);
                     var facilitators = System.Text.Json.JsonSerializer.Deserialize<List<FacilitatorData>>(facilitatorJson);
-                    memoryCache.Set(facilitatorsCacheKey, facilitators);
+                    lock (_facilitatorsWriteLock)
+                    {
+                        memoryCache.Set(facilitatorsCacheKey, facilitators);
+                    }
 
                     // Run the (slow) facilitator checks in the background so callers are not blocked.
                     _ = Task.Run(async () =>
@@ -225,7 +229,12 @@ namespace x402dev.Services
                     }
                 }
 
-                memoryCache.Set(facilitatorsCacheKey, facilitators);
+                // A content refresh may have replaced the cached list while the checks ran: keep it.
+                lock (_facilitatorsWriteLock)
+                {
+                    var current = GetFromCache<List<FacilitatorData>>(facilitatorsCacheKey);
+                    memoryCache.Set(facilitatorsCacheKey, FacilitatorCheckResults.Apply(current, cachedFacilitators, facilitators));
+                }
 
             }
             finally
