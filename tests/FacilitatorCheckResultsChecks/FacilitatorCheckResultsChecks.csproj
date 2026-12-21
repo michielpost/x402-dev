@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../src/x402dev.Services/Models/FacilitatorData.cs" Link="FacilitatorData.cs" />
+    <Compile Include="../../src/x402dev.Services/FacilitatorCheckResults.cs" Link="FacilitatorCheckResults.cs" />
+  </ItemGroup>
+</Project>
