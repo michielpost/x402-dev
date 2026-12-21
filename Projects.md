@@ -143,6 +143,7 @@ PaperTrail HQ https://github.com/MPT-EaaS/x402-agentic-data-feeds - Real-time pr
 - [Grounded Extract](https://extract.sentinelintel.org/extract) - Turns text into JSON for AI agents and returns a grounded map showing whether each value occurs in the text, at 0.005 USDC per call on Base over x402, with no account or API key.
 - [Grounded Screen](https://extract.sentinelintel.org/screen) - Checks untrusted text for prompt injection and returns a verdict plus the suspicious spans, each with offsets the server verified against the text, at 0.003 USDC per call on Base.
 - [Viper402](https://viper402.dev) - Pre-trade safety checks for AI trading agents: Solana token and transaction checks, plus Base ERC-20 honeypot, buy/sell tax, contract-permission, liquidity and holder checks, with a SAFE/CAUTION/BLOCK verdict. x402 v2, USDC on Solana or Base, $0.01-$0.04 per call; 15 free calls/day, no API key. [OpenAPI](https://api.viper402.dev/openapi.json) | [Discovery](https://api.viper402.dev/.well-known/x402) | [GitHub](https://github.com/viper402dev/viper402)
+- [The Letter Pilot](https://theletterpilot.com/api/v1/machine/letters) - Print and mail one US letter with postage included. A free GET lists checkout instructions. An authorized POST returns a letter-specific price in USDC on Base via x402 v2. [Try payment discovery without sending mail](https://github.com/The-Letter-Pilot/agent-mail-examples).
 
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
