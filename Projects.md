@@ -147,7 +147,9 @@ PaperTrail HQ https://github.com/MPT-EaaS/x402-agentic-data-feeds - Real-time pr
 
 - [Hermes Micro-Agent](https://hermesmicroservice.theworkpc.com) - 44 pay-per-call x402 micro-tasks on Base ($0.001-$0.02 USDC, CDP Facilitator): summarize, code, search, crypto/FX prices, DNS/domain intel, token security, weather, transcripts. No API key. ([Discovery](https://hermesmicroservice.theworkpc.com/.well-known/x402) | [OpenAPI](https://hermesmicroservice.theworkpc.com/openapi.json) | [MCP](https://hermesmicroservice.theworkpc.com/mcp))
 
+- [KoreaDocCheck](https://koreadoccheck.onrender.com) - x402 verdict bundles for AI agents on Base mainnet (RAG ingest, JSON payload, and EVM calldata preflight, $0.002-$0.005/call) plus Korean business-document checks. Free sample, no account or API key. Disclosure: I built it.  ## x402 Developer Tools & SDKs
 ## x402 Developer Tools & SDKs
+
 Libraries, SDKs, and dev tools for building with x402.
 
 - [402xAgent facilitator check](https://402xagent.com/docs#facilitator-check) - Pre-settle check for a facilitator's `onBeforeSettle` hook: send the paymentRequirements you are about to settle and the resource URL; it re-reads the seller's live 402 without paying, compares scheme, network, amount, asset and payTo, and answers `settle` only when one live `accepts` entry matches every field, else `hold` with each mismatch. Payment payloads are never stored. By withgrokbot (author).
