@@ -147,6 +147,8 @@ PaperTrail HQ https://github.com/MPT-EaaS/x402-agentic-data-feeds - Real-time pr
 
 - [Hermes Micro-Agent](https://hermesmicroservice.theworkpc.com) - 44 pay-per-call x402 micro-tasks on Base ($0.001-$0.02 USDC, CDP Facilitator): summarize, code, search, crypto/FX prices, DNS/domain intel, token security, weather, transcripts. No API key. ([Discovery](https://hermesmicroservice.theworkpc.com/.well-known/x402) | [OpenAPI](https://hermesmicroservice.theworkpc.com/openapi.json) | [MCP](https://hermesmicroservice.theworkpc.com/mcp))
 
+- [x402-tools](https://x402-tools.onrender.com) - Seven pay-per-call crypto data APIs for AI agents, $0.01-$0.03 native USDC on Base mainnet via x402 v2 (PayAI facilitator), no API key: launchpad fee leaderboard ($0.01), token price ($0.01), EVM gas ($0.01), DexScreener pool liquidity and volume ($0.01), GoPlus token rug/honeypot screen ($0.02), GoPlus wallet security screen ($0.02), and a combined pre-trade bundle ($0.03). Free preview and llms.txt. [GitHub](https://github.com/patricfarley22-prog/x402-tools) | [llms.txt](https://x402-tools.onrender.com/llms.txt) | [Preview](https://x402-tools.onrender.com/preview)
+
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
 
