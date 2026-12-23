@@ -147,6 +147,8 @@ PaperTrail HQ https://github.com/MPT-EaaS/x402-agentic-data-feeds - Real-time pr
 
 - [Hermes Micro-Agent](https://hermesmicroservice.theworkpc.com) - 44 pay-per-call x402 micro-tasks on Base ($0.001-$0.02 USDC, CDP Facilitator): summarize, code, search, crypto/FX prices, DNS/domain intel, token security, weather, transcripts. No API key. ([Discovery](https://hermesmicroservice.theworkpc.com/.well-known/x402) | [OpenAPI](https://hermesmicroservice.theworkpc.com/openapi.json) | [MCP](https://hermesmicroservice.theworkpc.com/mcp))
 
+- [KasGate](https://kasgate.app) - Kaspa native HTTP 402 gateway for AI agents with 9 live Mainnet paid endpoints in KAS, accepting x402, k402, and Machine Payments Protocol challenges with method="kaspa". [Directory](https://gw.kasgate.app/v1/directory) | [Discovery](https://gw.kasgate.app/.well-known/x402) | [OpenAPI](https://gw.kasgate.app/openapi.json) | [MPP docs](https://kasgate.app/docs/mpp) | [GitHub](https://github.com/Kasgate/kasgate)
+
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
 
