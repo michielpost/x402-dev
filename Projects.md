@@ -149,6 +149,7 @@ PaperTrail HQ https://github.com/MPT-EaaS/x402-agentic-data-feeds - Real-time pr
 - [NorthWest Wa x402 Pre-Flight & Bazaar Readiness Checker](https://api.northwestwa.com/v1/docs) - Pay-per-call x402 v2 checks and data on Base USDC: pre-flight, MCP/SEO/email audits, Canadian energy and company data, Japanese company, hazard and tariff lookups. 21 paid mainnet endpoints; 38 MCP tools. [Discovery](https://api.northwestwa.com/.well-known/x402) | [MCP](https://api.northwestwa.com/mcp) | [GitHub](https://github.com/Northwestwa/x402-agent-starter)
 
 - [KasGate](https://kasgate.app) - Kaspa native HTTP 402 gateway for AI agents with 9 live Mainnet paid endpoints in KAS, accepting x402, k402, and Machine Payments Protocol challenges with method="kaspa". [Directory](https://gw.kasgate.app/v1/directory) | [Discovery](https://gw.kasgate.app/.well-known/x402) | [OpenAPI](https://gw.kasgate.app/openapi.json) | [MPP docs](https://kasgate.app/docs/mpp) | [GitHub](https://github.com/Kasgate/kasgate)
+- [Magent](https://magentlab.com) - Cited clinical calculators (842) and medical code lookup (ICD-10-CM, RxNorm, LOINC) for AI agents: deterministic published-formula arithmetic with source citations, $0.005 per call in USDC on Base via x402 v2, no API key. Streamable HTTP MCP at https://magentlab.com/mcp. Not a medical device. [Discovery](https://api.magentlab.com/.well-known/x402) | [OpenAPI](https://api.magentlab.com/openapi.json)
 
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
