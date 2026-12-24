@@ -208,6 +208,8 @@ Libraries, SDKs, and dev tools for building with x402.
 - [Verified x402](https://github.com/verifiedx402/verified-x402-mcp) - MCP server and directory of paid x402 APIs with free search and endpoint check tools and a paid ranked recommendation. Also published on npm as [@verifiedx402/mcp](https://www.npmjs.com/package/@verifiedx402/mcp).
 - [grounded-screen](https://github.com/argus-forge/grounded-screen) - Python client, Claude Code hook and LiteLLM guardrail that screens tool results for prompt injection before the agent reads them, at 0.003 USDC per screened call on Base, with no account.
 
+- [arma-x402-audit](https://arma-x402-audit.fastmesh.dev) - Free read-only x402 v1/v2 readiness auditor and live HTTP 402 checker (12 rules: EIP-712 `extra`, CAIP-2, header/body coherence, Bazaar Draft 2020-12 schema, `Cache-Control: no-store`, CORS `Expose-Headers`) with copy-paste fixed challenge JSON; optional $0.01 Base USDC deep-audit endpoint via PayAI facilitator. MIT CLI and Worker. [Discovery](https://arma-x402-audit.fastmesh.dev/.well-known/x402) | [llms.txt](https://arma-x402-audit.fastmesh.dev/llms.txt) | [GitHub](https://github.com/pjrpjr/arma-x402-kit)
+
 ## x402 Developer Sandboxes & Testing
 Tools and playgrounds to experiment and prototype with x402.
 
