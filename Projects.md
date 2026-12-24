@@ -149,6 +149,8 @@ PaperTrail HQ https://github.com/MPT-EaaS/x402-agentic-data-feeds - Real-time pr
 
 - [KasGate](https://kasgate.app) - Kaspa native HTTP 402 gateway for AI agents with 9 live Mainnet paid endpoints in KAS, accepting x402, k402, and Machine Payments Protocol challenges with method="kaspa". [Directory](https://gw.kasgate.app/v1/directory) | [Discovery](https://gw.kasgate.app/.well-known/x402) | [OpenAPI](https://gw.kasgate.app/openapi.json) | [MPP docs](https://kasgate.app/docs/mpp) | [GitHub](https://github.com/Kasgate/kasgate)
 
+- [arb-x402-devkit](https://arb-x402-devkit.arb-x402-devkit.workers.dev) - Zero-dependency Arbitrum One Native USDC (`eip155:42161`) x402 v2 middleware and live pay-per-call API on Cloudflare Workers: Arbitrum address/contract/EIP-1967 proxy risk inspector ($0.05 USDC) and SSRF-safe web text extractor ($0.02 USDC), supporting both x402 facilitator and 0%-fee direct on-chain ERC-20 receipt verification. [Discovery](https://arb-x402-devkit.arb-x402-devkit.workers.dev/.well-known/x402) | [llms.txt](https://arb-x402-devkit.arb-x402-devkit.workers.dev/llms.txt) | [GitHub](https://github.com/dottibo/arb-x402-devkit)
+
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
 
