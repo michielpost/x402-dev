@@ -149,6 +149,8 @@ PaperTrail HQ https://github.com/MPT-EaaS/x402-agentic-data-feeds - Real-time pr
 
 - [KasGate](https://kasgate.app) - Kaspa native HTTP 402 gateway for AI agents with 9 live Mainnet paid endpoints in KAS, accepting x402, k402, and Machine Payments Protocol challenges with method="kaspa". [Directory](https://gw.kasgate.app/v1/directory) | [Discovery](https://gw.kasgate.app/.well-known/x402) | [OpenAPI](https://gw.kasgate.app/openapi.json) | [MPP docs](https://kasgate.app/docs/mpp) | [GitHub](https://github.com/Kasgate/kasgate)
 
+- [Poly Radar](https://poly-radar-x402.compelyrhglux.workers.dev/) - x402 API for Polymarket odds and volume-move alerts, with Telegram bots for alerts and Solana/Base token scans. [Telegram](https://t.me/ZenoPolyRadarBot)
+
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
 
