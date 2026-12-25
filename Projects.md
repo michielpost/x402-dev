@@ -216,6 +216,7 @@ Tools and playgrounds to experiment and prototype with x402.
 
 - [x402 Cloudflare Playground](https://playground.x402.cloudflare.com/) - Run and test x402 flows in Cloudflare Workers
 - [Settlens](https://settlens.com/tools/x402-checker) - Free browser checker for x402 V2 HTTP payment requirements: validates the schema, requested resource binding and recipient, asset, network and amount policies without signing or sending a payment.
+- [AgentPay Lab](https://apify.com/moonlit_eccentric_dp1/agentpay-lab) - Experimental AI agent payment safety benchmark with 8 synthetic x402 scenarios covering authorization, spending limits, consent and settlement. No wallet or real transactions required. [GitHub](https://github.com/nacirighani-netizen/agentpay-lab-starter)
 
 ## x402 Learning & Community Resources
 Educational content, directories, and resource hubs.
