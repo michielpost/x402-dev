@@ -153,6 +153,8 @@ PaperTrail HQ https://github.com/MPT-EaaS/x402-agentic-data-feeds - Real-time pr
 - [Baywick](https://www.baywick.co.uk/) - Pay-per-call UK house price data by postcode district for England and Wales, from HM Land Registry, over x402 v2 in USDC on Base: area profile 0.05 USDC, budget comparison 0.03 USDC. No account or API key. [OpenAPI](https://www.baywick.co.uk/openapi.json) | [Manifest](https://www.baywick.co.uk/.well-known/x402)
 - [Milypay](https://milypay.xyz) - Australian data APIs (ABN, company, G-NAF address and BSB lookups) paid per call over x402 on Solana and Base, for API sellers. No account or API key. [Discovery](https://milypay.xyz/.well-known/x402) | [OpenAPI](https://milypay.xyz/openapi.json)
 
+- [Sovereign AI Hub](https://sovereign-ai.psyverse.fun) - 87 live pay-per-call x402 v2 & Streamable HTTP MCP microservices on Base USDC ($0.002–$0.02/call, no API keys) covering DevSecOps firewalls (KubeGuard, DockerGuard, ActionGuard, SQLGuard, BashGuard, TLSGuard, CronGuard, ShipGuard, SkillGuard), agent ops (TruncGuard, ReplayPulse, ContextDiet), DeFi & treasury (BaseSignal, ChainPulse, BridgePulse, PerpPulse, StatementPulse), and compliance/commerce (PolicyPulse, GeoPulse, TariffPulse, ReceiptProof). [Discovery](https://sovereign-ai.psyverse.fun/.well-known/x402.json) | [OpenAPI](https://sovereign-ai.psyverse.fun/openapi.json) | [MCP](https://sovereign-ai.psyverse.fun/mcp) | [Catalog](https://sovereign-ai.psyverse.fun/api/catalog) | [GitHub](https://github.com/gewenbo01-debug/sovereign-ai-hub)
+
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
 
@@ -212,6 +214,9 @@ Libraries, SDKs, and dev tools for building with x402.
 
 - [Verified x402](https://github.com/verifiedx402/verified-x402-mcp) - MCP server and directory of paid x402 APIs with free search and endpoint check tools and a paid ranked recommendation. Also published on npm as [@verifiedx402/mcp](https://www.npmjs.com/package/@verifiedx402/mcp).
 - [grounded-screen](https://github.com/argus-forge/grounded-screen) - Python client, Claude Code hook and LiteLLM guardrail that screens tool results for prompt injection before the agent reads them, at 0.003 USDC per screened call on Base, with no account.
+
+- [x402 LaunchKit](https://x402-kit.psyverse.fun) - Free 10-point x402 v2, Bazaar schema, SSRF, and MCP compliance readiness auditor (`GET /api/audit-fast`) plus zero-dependency Node/Python paywall verification helpers (`$0.01` deep audit on Base USDC). [Discovery](https://x402-kit.psyverse.fun/.well-known/x402.json) | [OpenAPI](https://x402-kit.psyverse.fun/openapi.json) | [MCP](https://x402-kit.psyverse.fun/mcp) | [GitHub](https://github.com/gewenbo01-debug/x402-launch-kit)
+- [Agent Paywall Kit](https://github.com/gewenbo01-debug/agent-paywall-kit) - Zero-dependency HTTP 402 + EVM (Base, Arbitrum, Polygon) USDC/USDT payment verification and replay-protection ledger for autonomous API monetization.
 
 ## x402 Developer Sandboxes & Testing
 Tools and playgrounds to experiment and prototype with x402.
