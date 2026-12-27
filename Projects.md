@@ -219,6 +219,8 @@ Tools and playgrounds to experiment and prototype with x402.
 - [x402 Cloudflare Playground](https://playground.x402.cloudflare.com/) - Run and test x402 flows in Cloudflare Workers
 - [Settlens](https://settlens.com/tools/x402-checker) - Free browser checker for x402 V2 HTTP payment requirements: validates the schema, requested resource binding and recipient, asset, network and amount policies without signing or sending a payment.
 - [AgentPay Lab](https://apify.com/moonlit_eccentric_dp1/agentpay-lab) - Experimental AI agent payment safety benchmark with 8 synthetic x402 scenarios covering authorization, spending limits, consent and settlement. No wallet or real transactions required. [GitHub](https://github.com/nacirighani-netizen/agentpay-lab-starter)
+- [x402 Watch](https://pnelycri.github.io/x402-watch/) - Public uptime and conformance board for ~3,500 live x402 sellers: re-probes every seller's unpaid challenge every few hours, cross-checks failures with the Coinbase validator, and serves a free per-seller status page, SVG badge and a `/feed` of status changes. [GitHub](https://github.com/pnelycrI/x402-watch)
+- [x402-conformance-check](https://github.com/pnelycrI/x402-conformance-check) - Open-source CLI and GitHub Action that probes every route in your `/.well-known/x402` manifest without paying, flags routes that return 400/401/404/500 instead of a valid 402 challenge, and can replay failures through the Coinbase validator (`--cdp`).
 
 ## x402 Learning & Community Resources
 Educational content, directories, and resource hubs.
