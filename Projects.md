@@ -153,7 +153,7 @@ PaperTrail HQ https://github.com/MPT-EaaS/x402-agentic-data-feeds - Real-time pr
 - [Baywick](https://www.baywick.co.uk/) - Pay-per-call UK house price data by postcode district for England and Wales, from HM Land Registry, over x402 v2 in USDC on Base: area profile 0.05 USDC, budget comparison 0.03 USDC. No account or API key. [OpenAPI](https://www.baywick.co.uk/openapi.json) | [Manifest](https://www.baywick.co.uk/.well-known/x402)
 - [Milypay](https://milypay.xyz) - Australian data APIs (ABN, company, G-NAF address and BSB lookups) paid per call over x402 on Solana and Base, for API sellers. No account or API key. [Discovery](https://milypay.xyz/.well-known/x402) | [OpenAPI](https://milypay.xyz/openapi.json)
 
-- [LedgerProof](https://ledgerproof-proxy.onrender.com/api/verify-ledger) - Pay-per-call ledger verification for AI agents: submit a debit/credit journal batch, pay $0.50 USDC on Base via x402 v2 (no API key), and receive a deterministic trial-balance proof with totals, delta, and a SHA-256 audit hash. [GitHub](https://github.com/huntermyers103121-png/x402-verifier) | [OpenAPI](https://ledgerproof-proxy.onrender.com/openapi.json) | [Discovery](https://ledgerproof-proxy.onrender.com/.well-known/x402)
+- [LedgerProof](https://github.com/huntermyers103121-png/x402-verifier) - Pay-per-call ledger verification for AI agents: journal batch in, $0.50 USDC on Base via x402 v2, deterministic trial-balance proof with totals, delta, and SHA-256 audit hash. [x402scan](https://www.x402scan.com/server/b79c32b0-19a3-444c-b241-bf9f523d7f7d)
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
 
