@@ -153,7 +153,7 @@ PaperTrail HQ https://github.com/MPT-EaaS/x402-agentic-data-feeds - Real-time pr
 - [Baywick](https://www.baywick.co.uk/) - Pay-per-call UK house price data by postcode district for England and Wales, from HM Land Registry, over x402 v2 in USDC on Base: area profile 0.05 USDC, budget comparison 0.03 USDC. No account or API key. [OpenAPI](https://www.baywick.co.uk/openapi.json) | [Manifest](https://www.baywick.co.uk/.well-known/x402)
 - [Milypay](https://milypay.xyz) - Australian data APIs (ABN, company, G-NAF address and BSB lookups) paid per call over x402 on Solana and Base, for API sellers. No account or API key. [Discovery](https://milypay.xyz/.well-known/x402) | [OpenAPI](https://milypay.xyz/openapi.json)
 
-- [CiteCheck x402](https://chuktaiwai.com/citecheck/) - Academic DOI and citation verification API backed by Crossref and OpenAlex over x402 v2 in USDC on Base: 0.05 USDC (1-25 citations), 9.00 USDC (up to 100 citations). No account or API key. [Discovery](https://vps.chuktaiwai.com/.well-known/x402.json) | [llms.txt](https://vps.chuktaiwai.com/llms.txt)
+- [CiteCheck x402](https://chuktaiwai.com/citecheck/) - Academic DOI and citation hallucination verification API backed by Crossref and OpenAlex, over x402 v2 in USDC on Base: standard check 0.05 USDC (1-25 citations), batch check 9.00 USDC (up to 100 citations). No account or API key. [OpenAPI](https://chuktaiwai.com/citecheck/openapi.json) | [Manifest](https://chuktaiwai.com/citecheck/x402.json)
 
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
