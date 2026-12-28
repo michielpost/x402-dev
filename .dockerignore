@@ -1,0 +1,31 @@
+# Git and local tooling
+.git
+.gitignore
+.vs
+.vscode
+.claude
+.github
+
+# Build output
+**/bin/
+**/obj/
+**/out/
+
+# Local logs and SQLite sidecar files are not needed in the image.
+# The seed database is included explicitly so it can be copied to /app/data
+# on first start.
+**/logs/
+**/*.db-shm
+**/*.db-wal
+*.log
+
+# Only the server seed database is needed from App_Data folders.
+**/App_Data/*
+!src/x402dev/Server/App_Data/x402dev.db
+
+# Not needed to build or run the server
+tests/
+README.md
+LICENSE
+*.user
+*.suo
