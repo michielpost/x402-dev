@@ -153,6 +153,8 @@ PaperTrail HQ https://github.com/MPT-EaaS/x402-agentic-data-feeds - Real-time pr
 - [Baywick](https://www.baywick.co.uk/) - Pay-per-call UK house price data by postcode district for England and Wales, from HM Land Registry, over x402 v2 in USDC on Base: area profile 0.05 USDC, budget comparison 0.03 USDC. No account or API key. [OpenAPI](https://www.baywick.co.uk/openapi.json) | [Manifest](https://www.baywick.co.uk/.well-known/x402)
 - [Milypay](https://milypay.xyz) - Australian data APIs (ABN, company, G-NAF address and BSB lookups) paid per call over x402 on Solana and Base, for API sellers. No account or API key. [Discovery](https://milypay.xyz/.well-known/x402) | [OpenAPI](https://milypay.xyz/openapi.json)
 
+- [Checksmith SafeCheck](https://safecheck.checksmith.dev) - Deterministic Base Mainnet pre-flight security API & Streamable HTTP MCP server ($0.01 USDC/call via x402 v2, zero API keys, Verify -> Execute -> Settle): atomic Uniswap v2/v3 & Aerodrome ERC-20 honeypot/buy-sell tax simulator (`/v1/preflight/token`), calldata/approval/MultiSend dry-run auditor (`/v1/preflight`), Safe counterfactual CREATE2 parity verifier (`/v1/preflight/safe-parity`), and batch EIP-7702 inspector (`/v1/preflight/eip7702`). [Discovery](https://safecheck.checksmith.dev/.well-known/x402.json) | [OpenAPI](https://safecheck.checksmith.dev/openapi.json) | [llms.txt](https://safecheck.checksmith.dev/llms.txt) | [MCP](https://safecheck.checksmith.dev/mcp) | [GitHub](https://github.com/checksmith-dev/safecheck)
+
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
 
