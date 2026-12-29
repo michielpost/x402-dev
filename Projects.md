@@ -153,6 +153,8 @@ PaperTrail HQ https://github.com/MPT-EaaS/x402-agentic-data-feeds - Real-time pr
 - [Baywick](https://www.baywick.co.uk/) - Pay-per-call UK house price data by postcode district for England and Wales, from HM Land Registry, over x402 v2 in USDC on Base: area profile 0.05 USDC, budget comparison 0.03 USDC. No account or API key. [OpenAPI](https://www.baywick.co.uk/openapi.json) | [Manifest](https://www.baywick.co.uk/.well-known/x402)
 - [Milypay](https://milypay.xyz) - Australian data APIs (ABN, company, G-NAF address and BSB lookups) paid per call over x402 on Solana and Base, for API sellers. No account or API key. [Discovery](https://milypay.xyz/.well-known/x402) | [OpenAPI](https://milypay.xyz/openapi.json)
 
+- [Checksmith VerifySmith](https://verifysmith.checksmith.dev) - Email deliverability, disposable/role checks, IANA RDAP age, SPF/DMARC/DKIM audits & 10-item batch API + MCP ($0.01 USDC via x402 v2 on Base). [OpenAPI](https://verifysmith.checksmith.dev/openapi.json) | [Discovery](https://verifysmith.checksmith.dev/.well-known/x402.json) | [MCP](https://verifysmith.checksmith.dev/mcp) | [llms.txt](https://verifysmith.checksmith.dev/llms.txt)
+
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
 
