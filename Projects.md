@@ -154,6 +154,7 @@ PaperTrail HQ https://github.com/MPT-EaaS/x402-agentic-data-feeds - Real-time pr
 - [Milypay](https://milypay.xyz) - Australian data APIs (ABN, company, G-NAF address and BSB lookups) paid per call over x402 on Solana and Base, for API sellers. No account or API key. [Discovery](https://milypay.xyz/.well-known/x402) | [OpenAPI](https://milypay.xyz/openapi.json)
 
 - [Checksmith SafeCheck](https://safecheck.checksmith.dev) - Base Mainnet pre-flight security API & MCP ($0.01 USDC via x402 v2): atomic ERC-20 honeypot/tax sim, calldata dry-run, Safe CREATE2 & EIP-7702 checks. [OpenAPI](https://safecheck.checksmith.dev/openapi.json) | [Discovery](https://safecheck.checksmith.dev/.well-known/x402.json) | [MCP](https://safecheck.checksmith.dev/mcp) | [GitHub](https://github.com/checksmith-dev/safecheck)
+- [Freshness Oracle](https://gfecgchzdozxivlrqttm.supabase.co/functions/v1/freshness-oracle) - Signed web verification ($0.02) and multi-source claim resolution ($10/$25/$50) for AI agents on Base via x402. EIP-191 proofs, offline verifier SDK + schema ([GitHub](https://github.com/FreshStartTy/freshness-oracle)). [Discovery](https://gfecgchzdozxivlrqttm.supabase.co/functions/v1/freshness-oracle/.well-known/x402)
 
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
