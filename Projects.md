@@ -155,6 +155,8 @@ PaperTrail HQ https://github.com/MPT-EaaS/x402-agentic-data-feeds - Real-time pr
 
 - [Checksmith SafeCheck](https://safecheck.checksmith.dev) - Base Mainnet pre-flight security API & MCP ($0.01 USDC via x402 v2): atomic ERC-20 honeypot/tax sim, calldata dry-run, Safe CREATE2 & EIP-7702 checks. [OpenAPI](https://safecheck.checksmith.dev/openapi.json) | [Discovery](https://safecheck.checksmith.dev/.well-known/x402.json) | [MCP](https://safecheck.checksmith.dev/mcp) | [GitHub](https://github.com/checksmith-dev/safecheck)
 
+- [Freshness Oracle](https://gfecgchzdozxivlrqttm.supabase.co/functions/v1/freshness-oracle) - Signed, timestamped web verification ($0.02) and multi-source claim-resolution API ($10/$25/$50) for AI agents on Base via x402 v2. EIP-191 signed attestations with content hashes and evidence excerpts; offline verifier SDK and JSON schema ([GitHub](https://github.com/FreshStartTy/freshness-oracle)). [Discovery](https://gfecgchzdozxivlrqttm.supabase.co/functions/v1/freshness-oracle/.well-known/x402) | [llms.txt](https://gfecgchzdozxivlrqttm.supabase.co/functions/v1/freshness-oracle/llms.txt)
+
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
 
