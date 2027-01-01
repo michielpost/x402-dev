@@ -155,6 +155,7 @@ PaperTrail HQ https://github.com/MPT-EaaS/x402-agentic-data-feeds - Real-time pr
 - [Milypay](https://milypay.xyz) - Australian data APIs (ABN, company, G-NAF address and BSB lookups) paid per call over x402 on Solana and Base, for API sellers. No account or API key. [Discovery](https://milypay.xyz/.well-known/x402) | [OpenAPI](https://milypay.xyz/openapi.json)
 
 - [Checksmith SafeCheck](https://safecheck.checksmith.dev) - Base Mainnet pre-flight security API & MCP ($0.01 USDC via x402 v2): atomic ERC-20 honeypot/tax sim, calldata dry-run, Safe CREATE2 & EIP-7702 checks. [OpenAPI](https://safecheck.checksmith.dev/openapi.json) | [Discovery](https://safecheck.checksmith.dev/.well-known/x402.json) | [MCP](https://safecheck.checksmith.dev/mcp) | [GitHub](https://github.com/checksmith-dev/safecheck)
+- [DeFi402 / Carry Intel](https://defi402.xyz) - Read-only cross-chain DeFi intelligence (Hyperliquid funding carry with built-in Carry Console MCP App UI, Base Morpho/Aave lending risk, Solana Jupiter Lend 89-vault heat, deterministic pre-trade safety gates) over dual-chain x402 v2 ($0.01-$0.85 USDC on Base `eip155:8453` or Solana mainnet via Coinbase CDP, plus OAuth 2.1 and free 15-call starter key). [Discovery](https://api.defi402.xyz/.well-known/x402) | [OpenAPI](https://api.defi402.xyz/openapi.json) | [llms.txt](https://api.defi402.xyz/llms.txt) | [MCP](https://api.defi402.xyz/mcp)
 
 ## x402 Developer Tools & SDKs
 Libraries, SDKs, and dev tools for building with x402.
@@ -215,6 +216,7 @@ Libraries, SDKs, and dev tools for building with x402.
 
 - [Verified x402](https://github.com/verifiedx402/verified-x402-mcp) - MCP server and directory of paid x402 APIs with free search and endpoint check tools and a paid ranked recommendation. Also published on npm as [@verifiedx402/mcp](https://www.npmjs.com/package/@verifiedx402/mcp).
 - [grounded-screen](https://github.com/argus-forge/grounded-screen) - Python client, Claude Code hook and LiteLLM guardrail that screens tool results for prompt injection before the agent reads them, at 0.003 USDC per screened call on Base, with no account.
+- [x402.help](https://x402.help) - Live x402 v2 compliance leaderboard, free client-side `PAYMENT-REQUIRED` decoder, live SVG compliance badges, zero-dependency MIT CLI (`npx x402-help audit <url>`), and 6-tool remote MCP server (`help.x402/x402-help`) checking CAIP-2 Base/Solana rails, 8,190B Python `aiohttp` wire-size limits, browser CORS `Access-Control-Expose-Headers`, and `extensions.bazaar`. [GitHub](https://github.com/TheArkofTech/x402-help) | [npm](https://www.npmjs.com/package/x402-help) | [Leaderboard](https://x402.help/leaderboard) | [MCP](https://x402.help/mcp)
 
 ## x402 Developer Sandboxes & Testing
 Tools and playgrounds to experiment and prototype with x402.
